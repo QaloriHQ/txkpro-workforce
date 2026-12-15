@@ -7,7 +7,7 @@ import { sites, APP_URL, MARKETPLACE_JOIN } from './shared/content.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));
 const encode = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sellerFile=fs.readFileSync(path.join(root,'../public/ads.txt'),'utf8');
-assert.equal(sellerFile.trim().split('\n').length,20);
+assert.equal(sellerFile.trim().split('\n').length,32);
 assert.match(sellerFile,/^mgid\.com, 997582, DIRECT, d4c29acad76ce94f$/m);
 let linksChecked=0,pagesChecked=0;
 for (const [name,site] of Object.entries(sites)) {
